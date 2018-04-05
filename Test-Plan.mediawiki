@@ -1,6 +1,6 @@
 = Project Two Manual Test Plan =
 
-===Empty Views Test===
+===Empty Views/Navigation Test===
 # Launch App
 #Verify the following things
 #* Project Title, menu and overflow appear in the toolbar bar
@@ -17,16 +17,19 @@
 # Click the overflow button
 #* Verify menu options appear (Settings for now)
 # Select Settings
-# For each category
-# Select the category
-# type a word in the text box
-# select a color
+# Verify all categories appear
+# Select a category
+#Verify
+#*There's an add button
+#*A text box
+#*A color selector
+# Type something in the text box
+# Select a color
 # hit add
 # verify it moves to join the list
+#*With the correct text, color and a '-'
 # hit delete
-# re-add a type
-# make sure to remember it
-# hit ok
+# Verify it's deleted from the list
 # Return to calendar view
 # Hit the add icon
 # Verify this following
@@ -59,6 +62,17 @@
 #Hit Menu
 #Verify you return to the calendarview
 
+
+===Settings/Setup Test====
+# Click the overflow button and select settings
+# For each category
+#* Select the category
+#* type a word in the text box, remember this
+#* select a color, remember this
+#* hit add
+#* verify it moves to join the list
+#* hit ok
+
 === Add Test ===
 # Click Add From calendar view
 # Verify it opens a menu that includes all categories
@@ -76,4 +90,18 @@
 # Repeat Add Test, but hit save in the toolbar instead of 'X'
 
 ===Day List Navigation Test===
+#From calendar click today. It should have dots in it
+#Verify you are navigated to the Entry list screen
+#verify an entry/entries show up
+#Click an entry you remember just creating
+#Verifying all data you previously enter is populated
+#Make changes
+#hit 'x' and discard
+#Verify the entries is unchanged
+#Edit the entry and hit save
+#Verify it changes
+#Verify hitting 'add' from Entry list, creates a new entry
 
+===More===
+#Add settings until it goes off the screen
+#Add notes until it goes off the screen
