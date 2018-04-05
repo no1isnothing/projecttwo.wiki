@@ -1,0 +1,79 @@
+= Project Two Manual Test Plan =
+
+===Empty Views Test===
+# Launch App
+#Verify the following things
+#* Project Title, menu and overflow appear in the toolbar bar
+#* Calendar appears
+#** with correct month/year label.
+#** labels for days of the week
+#** with correct labels for days of month
+#** with days not in this month grayed out
+#** with today outlined and dimmed
+#* Add button is located at the bottom left
+# Slide the calendar right and left
+#* verify the months move correctly
+# Check tapping the arrows works the same as swiping
+# Click the overflow button
+#* Verify menu options appear (Settings for now)
+# Select Settings
+# For each category
+# Select the category
+# type a word in the text box
+# select a color
+# hit add
+# verify it moves to join the list
+# hit delete
+# re-add a type
+# make sure to remember it
+# hit ok
+# Return to calendar view
+# Hit the add icon
+# Verify this following
+#* The toolbar has an 'X', 'Create Entry: The Date' and 'Save'
+#* There is a seekbar labelled overall mood
+#* The seekbar is in the middle
+#* There is a text box with hint notes
+#* There is an add button at the button of the screen
+#Hit 'X'
+#Verify a dialog asking if you want to discard changes shows up
+#Select discard
+#Verify you are navigated back to the calendar view
+#*Verify it's appearance hasn't changed
+#Select an empty day
+#Verify the following
+#*The toolbar has menu, 'Entry List:Date, and overflow
+#*There's an add button at the bottom right
+#*The rest of the screen is blank
+#Hit enter
+#Verify the create entry screen is the same, except for the date
+#*the date should match the day you select from the calendar
+#Hit 'X'
+#Hit 'Discard'
+#Verify you've navigated back to the entry list view
+#Hit back
+#Verify you've returned to the calendar screen and it looks the same
+#Hit menu
+#Hit summary page
+#VErify the summary page - coming soon
+#Hit Menu
+#Verify you return to the calendarview
+
+=== Add Test ===
+# Click Add From calendar view
+# Verify it opens a menu that includes all categories
+# For Each Category
+#* Select it
+#* Verify the Option you entered in settings is there and useable
+# Hit Add
+# Verify the data appears below the text box when the dialog closes
+# Hit 'X'
+# Verify a dialog asking if you want to save or discard changes pops up
+# Hit Save
+# Verify you are navigated back to the calendar and appropriate colored dots appear
+
+# Repeat Add Test, but hit discard
+# Repeat Add Test, but hit save in the toolbar instead of 'X'
+
+===Day List Navigation Test===
+
