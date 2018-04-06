@@ -107,7 +107,7 @@
 #Add notes until it goes off the screen
 
 
-==Project Two Test Template==
+=Project Two Test Template=
 ====Sdk 19, xhdpi, Samsumg S5 skin====
 *Empty View/Nav Test - passed. looks a bit small
 *Setup/Settings Test - passed
