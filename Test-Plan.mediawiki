@@ -48,7 +48,7 @@
 #*The toolbar has menu, 'Entry List:Date, and overflow
 #*There's an add button at the bottom right
 #*The rest of the screen is blank
-#Hit enter
+#Hit Add
 #Verify the create entry screen is the same, except for the date
 #*the date should match the day you select from the calendar
 #Hit 'X'
