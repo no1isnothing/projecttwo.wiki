@@ -1,6 +1,1 @@
 ===Pre-Alpha===
-====Sdk 19, xhdpi, Samsumg S5 skin====
-*Empty View/Nav Test - passed. looks a bit small
-*Setup/Settings Test - passed
-*Add Test - found and fixed small bug related to settings, passed
-*Day List Nav Test - passed
