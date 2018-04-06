@@ -33,7 +33,7 @@
 # Return to calendar view
 # Hit the add icon
 # Verify this following
-#* The toolbar has an 'X', 'Create Entry: The Date' and 'Save'
+#* The toolbar has an 'X', 'Entry: The Date' and 'Save'
 #* There is a seekbar labelled overall mood
 #* The seekbar is in the middle
 #* There is a text box with hint notes
@@ -45,7 +45,7 @@
 #*Verify it's appearance hasn't changed
 #Select an empty day
 #Verify the following
-#*The toolbar has menu, 'Entry List:Date, and overflow
+#*The toolbar has menu, 'Entries:Date', and overflow
 #*There's an add button at the bottom right
 #*The rest of the screen is blank
 #Hit Add
@@ -86,8 +86,8 @@
 # Hit Save
 # Verify you are navigated back to the calendar and appropriate colored dots appear
 
-# Repeat Add Test, but hit discard
-# Repeat Add Test, but hit save in the toolbar instead of 'X'
+# Repeat Add Test, but hit discard and enter details in a different order
+# Repeat Add Test, but hit save in the toolbar instead of 'X' and enter details in a different order
 
 ===Day List Navigation Test===
 #From calendar click today. It should have dots in it
